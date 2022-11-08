@@ -3,6 +3,8 @@
 * [Custom Lookup Function](https://github.com/arp6333/xplusplus/wiki/Custom-Lookup-Function)
 * [Adding a Filter to a Field on a Form](https://github.com/arp6333/xplusplus/wiki/Adding-a-Filter-to-a-Field-on-a-Form)
 * [Creating Header Entity from Line Entity](https://github.com/arp6333/xplusplus/wiki/Creating-Header-Entity-from-Line-Entity)
+* [Mark Transactions / Invoices](https://github.com/arp6333/xplusplus/wiki/Mark-Transactions-Invoices)
+* [Import File into Entity Project through Code](https://github.com/arp6333/xplusplus/wiki/Import-File-into-Entity-Project-through-Code)
 
 
 
