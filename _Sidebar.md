@@ -2,6 +2,7 @@
 
 * [Custom Lookup Function](https://github.com/arp6333/xplusplus/wiki/Custom-Lookup-Function)
 * [Adding a Filter to a Field on a Form](https://github.com/arp6333/xplusplus/wiki/Adding-a-Filter-to-a-Field-on-a-Form)
+* [Creating Header Entity from Line Entity](https://github.com/arp6333/xplusplus/wiki/Creating-Header-Entity-from-Line-Entity)
 
 
 
