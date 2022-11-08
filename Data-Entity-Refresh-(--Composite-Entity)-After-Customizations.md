@@ -34,6 +34,8 @@
 
 <br>
 
+**Note:** if you make any code changes to an entity's code as well as the designer, you MUST refresh the entity list to see the changes **everytime**.
+
 8. This will run in batch, you can see the progress in the Batch jobs list ('System administration -> Inquiries -> Batch jobs')
 
 <img width="468" alt="image" src="https://user-images.githubusercontent.com/37150799/199097013-763f61b5-6dab-429c-b14d-77f2642e8f5e.png">
