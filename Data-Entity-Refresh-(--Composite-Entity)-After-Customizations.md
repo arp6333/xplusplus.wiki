@@ -34,7 +34,7 @@
 
 <br>
 
-**Note:** if you make any code changes to an entity's code as well as the designer, you MUST refresh the entity list to see the changes **everytime**.
+**Note:** if you make any code changes to an entity's code (not just the design), you MUST refresh the entity list to see the changes **every time**.
 
 8. This will run in batch, you can see the progress in the Batch jobs list ('System administration -> Inquiries -> Batch jobs')
 
