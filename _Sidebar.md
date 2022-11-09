@@ -28,6 +28,7 @@
 * [Surrogate, Alternate, Primary Keys](https://learn.microsoft.com/en-us/dynamicsax-2012/developer/table-keys-surrogate-alternate-replacement-primary-and-foreign)
 * [Data Entity method call sequence](https://axatoz.wordpress.com/2019/03/10/d365-data-entity-sequence/)
 * [Import data through DMF data project through x++ code](https://community.dynamics.com/365/financeandoperations/b/startspacers/posts/d365fo-import-data-through-dmf-data-project-using-x)
+* [DMF import - cash discounts not calculated](https://gfeaxblog.wordpress.com/2018/04/22/ax-2012-solved-issue-dmf-opening-balance-import-cash-discounts-are-not-calculated/)
 
 </details>
 
@@ -49,6 +50,30 @@
 * [Model changed: "Object Reference Not Set Error"](https://community.dynamics.com/ax/f/microsoft-dynamics-ax-forum/274067/object-reference-not-set-error/780223)
 * [Warehouse Management App (WHS) tips](https://cloudblogs.microsoft.com/dynamics365/no-audience/2015/03/13/creating-custom-solutions-with-the-warehouse-mobile-device-portal/)
 * [Creating a custom batch job dialog class](https://dynamics365musings.com/d365-batch-job/)
+* [REST in x++](https://allaboutdynamic.com/2020/09/07/d365-fo-consume-call-restful-api-using-x-pass-request-header-post-json-message-in-body/)
+
+</details>
+
+<details>
+<summary><strong>Power Apps Flows / Automate</strong></summary>
+
+* [Flow filter queries](https://diyd365.com/2019/11/20/every-power-automate-ms-flow-filter-query-you-ever-wanted-to-know-as-a-functional-consultant/)
+* [DocuSign integration](https://www.linkedin.com/pulse/integrating-microsoft-flow-docusign-rest-api-sarat-piridi/)
+* [DocuSign request signature by email](https://developers.docusign.com/docs/esign-rest-api/how-to/request-signature-email-remote/)
+* [DocuSign Connector tutorial](https://www.youtube.com/watch?v=D3lkfM8kFbg&ab_channel=JonLevesque)
+
+</details>
+
+<details>
+<summary><strong>Power Apps Portals</strong></summary>
+
+* [Validators on user profile pages](https://crmtipoftheday.com/1327/validators-on-user-profile-pages-in-power-apps-portals/)
+* [Customize profile page](https://www.youtube.com/watch?v=nPmGVuXacVk&ab_channel=SoftchiefLearn)
+* [Portal 'Confirm Email' option](https://community.dynamics.com/365/b/daringdynamics/posts/dynamics-365-portal-confirm-email-error)
+* [Add custom JavaScript to a form](https://learn.microsoft.com/en-us/power-apps/maker/portals/configure/add-custom-javascript)
+* [Migrate portal configuration](https://learn.microsoft.com/en-us/power-apps/maker/portals/admin/migrate-portal-configuration?tabs=CLI)
+* [Mailbox setup, queue](https://d365goddess.com/dynamics-365-customer-service-setup-mailbox-for-automatic-case-creation/)
+* ['Forgot password' functionality](https://meganvwalker.com/forgotten-password-functionality-dynamics-365/)
 
 </details>
 
