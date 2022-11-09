@@ -21,7 +21,6 @@
 
 ## **Resources**
 
-* [Dynamics 365 for Finance and Operations Development cookbook](https://www.amazon.com/Dynamics-Finance-Operations-Development-Cookbook/dp/1786468867/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1631642341&sr=8-3)
 <details>
 <summary><strong>Tables and Data Entities</strong></summary>
 * ["The natural key for the table was not found" error in the Dynamics 365 Data Entity Wizard](https://stoneridgesoftware.com/dealing-with-the-the-natural-key-for-the-table-was-not-found-error-in-the-dynamics-365-data-entity-wizard/)
@@ -49,5 +48,9 @@
 * ["This website cannot be started. Another website may be using the same port"](https://community.dynamics.com/365/financeandoperations/f/dynamics-365-for-finance-and-operations-forum/423164/unable-to-start-aos-service-from-iis-manager---dynamics-365-finops)
 * [Connect to UAT/TEST Database](https://dynamics365musings.com/how-to-connect-to-a-test-d365-database/)
 * [Visual Studio D365 Extension](https://community.dynamics.com/365/financeandoperations/f/dynamics-365-for-finance-and-operations-forum/417471/updating-visual-studio-removed-finance-and-operations-d365-extension)
+</details>
+<details>
+<summary><strong>Other</strong></summary>
+* [Dynamics 365 for Finance and Operations Development cookbook](https://www.amazon.com/Dynamics-Finance-Operations-Development-Cookbook/dp/1786468867/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1631642341&sr=8-3)
 </details>
 
