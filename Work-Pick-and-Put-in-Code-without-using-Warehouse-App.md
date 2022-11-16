@@ -1,8 +1,8 @@
-Execution order of the regular WH app process with equivalent code (full code at bottom).
+Execution order of the regular Warehouse app process with equivalent code (full code at bottom).
 
 App Process would be:
 
-1. Login to WH app (action:WHSWorkExecute in browser)
+1. Login to Warehouse app (action:WHSWorkExecute in browser)
 2. Transloading
 3. Move and print label
 4. Enter Loc/LP and Item, click ok
