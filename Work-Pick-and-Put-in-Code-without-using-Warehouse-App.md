@@ -1,6 +1,6 @@
 Execution order of the regular WH app process with equivalent code (full code at bottom).
 
-Process would be:
+App Process would be:
 
 1. Login to WH app (action:WHSWorkExecute in browser)
 2. Transloading
@@ -11,13 +11,13 @@ Process would be:
 
 ## Relevant forms:
 
-action:WHSWorkExecute - open and use WH app in browser
+action:WHSWorkExecute - Open and use WH app in browser
 
-WHSLicensePlateLabel - created license plate labels
+WHSLicensePlateLabel - cCeated license plate labels
 
-WHSWorkTable - work and work lines
+WHSWorkTable - Work and work lines
 
-InventOnhandItem - show available items / batches, filter by:
+InventOnhandItem - Show available items / batches, filter by:
 
 * Location = Pick location
 * Warehouse = Warehouse to run in
