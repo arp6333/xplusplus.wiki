@@ -13,7 +13,7 @@ App Process would be:
 
 action:WHSWorkExecute - Open and use WH app in browser
 
-WHSLicensePlateLabel - cCeated license plate labels
+WHSLicensePlateLabel - Created license plate labels
 
 WHSWorkTable - Work and work lines
 
