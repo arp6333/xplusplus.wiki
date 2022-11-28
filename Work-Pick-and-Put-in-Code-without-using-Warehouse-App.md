@@ -166,7 +166,7 @@ WHSWorkTable::addTargetLicensePlate(workLine.WorkId, licensePlate);
 Change put location custom code:
 
 ``` C#
-WMSLocationId locationId = WMSLocation::whsGetLocationId(putLocation, WHSWorkUserSession::find(userWH).InventLocationId);
+WMSLocationId locationId = WMSLocation::whsGetLocationId(putLocation, warehouse);
 if (!locationId)
 {
 	throw error("@WAX755");    // 'Invalid location.'
@@ -207,6 +207,7 @@ workLine.reread();
 WHSWorkExecuteDisplay isInventoryStatusBeingChanged() - Method can check if true
 
 Otherwise, just make sure:
+
 ``` C#
 inventDim.InventStatusId   = toInventStatus;
 ... // and:
@@ -218,7 +219,10 @@ workCreate.parmFromInventStatusId(fromInventStatus);
 
 Line 9671: LineNum = 2 (the label line (1 = pick, 3 = put))
 
+Do any custom steps to the LP label here that need to be done before printing; it will be printed from labelBuild.buildLicensePlateLabels().
+
 License plate label creation custom code:
+
 ``` C#
 WHSLicensePlateLabelBuild labelBuild = new WHSLicensePlateLabelBuild(workLine.WorkId, WHSWorkLine::find((workLine.WorkId), 2), '', userWH);
 labelBuild.buildLicensePlateLabels();
@@ -228,100 +232,101 @@ workLine = workExecute.confirmCustomWork(workLine.WorkId, 2, userWH);
 ***
 
 ## Full code
+
 ```C#
 try
 {
-        // Get your work info here, including warehouse, pick location, put location, etc.
+    // Get your work info here, including warehouse, pick location, put location, etc.
 
-	WHSTmpMovementWork tmpMovementWork;
-	InventDim          inventDim;
-	WhsWorkCreate      workCreate;
-	WhsWorkExecute     workExecute;
-	WHSWorkBuildId     workBuildId;
-	WHSWorkLine        workLine;
+    WHSTmpMovementWork tmpMovementWork;
+    InventDim          inventDim;
+    WhsWorkCreate      workCreate;
+    WhsWorkExecute     workExecute;
+    WHSWorkBuildId     workBuildId;
+    WHSWorkLine        workLine;
 
-	workExecute = WhsWorkExecute::construct();
+    workExecute = WhsWorkExecute::construct();
 
-	// Find or create the InventDim
-	inventDim.inventBatchId    = batch;
-	inventDim.inventLocationId = warehouse;
-	inventDim.wMSLocationId    = pickLocation;
-	inventDim.InventStatusId   = toInventStatus;
-	inventDim.InventSiteId     = InventLocation::find(warehouse).inventSiteId;
-	inventDim                  = InventDim::findOrCreate(inventDim);
+    // Find or create the InventDim
+    inventDim.inventBatchId    = batch;
+    inventDim.inventLocationId = warehouse;
+    inventDim.wMSLocationId    = pickLocation;
+    inventDim.InventStatusId   = toInventStatus;
+    inventDim.InventSiteId     = InventLocation::find(warehouse).inventSiteId;
+    inventDim                  = InventDim::findOrCreate(inventDim);
 
-	// Create the work
-	tmpMovementWork.clear();
-	tmpMovementWork.InventDimId = inventDim.InventDimId;
-	tmpMovementWork.ItemId      = itemId;
-	tmpMovementWork.Qty         = netWeight;
-	tmpMovementWork.UnitID      = unitId;
+    // Create the work
+    tmpMovementWork.clear();
+    tmpMovementWork.InventDimId = inventDim.InventDimId;
+    tmpMovementWork.ItemId      = itemId;
+    tmpMovementWork.Qty         = netWeight;
+    tmpMovementWork.UnitID      = unitId;
 
-	ttsbegin;
+    ttsbegin;
 
-	workCreate = WHSWorkCreate::construct(tmpMovementWork);
-	workCreate.parmInventStatusId(toInventStatus);
-	workCreate.parmFromInventStatusId(fromInventStatus);
-	workCreate.parmCreatedBy(userWH);
-	workCreate.parmStartLocationId(pickLocation);
-	workCreate.parmCreateWorkInventTransWithTargetLP(false);
+    workCreate = WHSWorkCreate::construct(tmpMovementWork);
+    workCreate.parmInventStatusId(toInventStatus);
+    workCreate.parmFromInventStatusId(fromInventStatus);
+    workCreate.parmCreatedBy(userWH);
+    workCreate.parmStartLocationId(pickLocation);
+    workCreate.parmCreateWorkInventTransWithTargetLP(false);
 
-	workBuildId = workCreate.createWork();
+    workBuildId = workCreate.createWork();
 
-	ttscommit;
+    ttscommit;
 
-	// Pick
-	workLine     = WHSWorkTable::getFirstWorkLineByWorkBuildId(workBuildId, userWH);
-	licensePlate = this.generateLicensePlateId(itemId, unitId);
+    // Pick
+    workLine     = WHSWorkTable::getFirstWorkLineByWorkBuildId(workBuildId, userWH);
+    licensePlate = this.generateLicensePlateId(itemId, unitId);
 
-	workLine = workExecute.pickNonLicensePlateCheckDigitQuantities(
-		workLine.WorkId,
-		workLine.LineNum,
-		workLine.ItemId,
-		workLine.QtyRemain,
-		0,
-		workLine.UnitId,
-		userWH,
-		inventDim,
-		licensePlate,
-		false
-	);
+    workLine = workExecute.pickNonLicensePlateCheckDigitQuantities(
+        workLine.WorkId,
+        workLine.LineNum,
+        workLine.ItemId,
+        workLine.QtyRemain,
+        0,
+        workLine.UnitId,
+        userWH,
+        inventDim,
+        licensePlate,
+        false
+    );
 
-	WHSWorkTable::addTargetLicensePlate(workLine.WorkId, licensePlate);
+    WHSWorkTable::addTargetLicensePlate(workLine.WorkId, licensePlate);
 
-	// Set Put location
-	WMSLocationId locationId = WMSLocation::whsGetLocationId(putLocation, WHSWorkUserSession::find(userWH).InventLocationId);
-	if (!locationId)
-	{
-		throw error("@WAX755");
-	}
-	workExecute.updateWorkLineLocation(workLine.WorkId, 3, putLocation, userWH);
-	workLine.reread();
+    // Set Put location
+    WMSLocationId locationId = WMSLocation::whsGetLocationId(putLocation, warehouse);
+    if (!locationId)
+    {
+        throw error("@WAX755");
+    }
+    workExecute.updateWorkLineLocation(workLine.WorkId, 3, putLocation, userWH);
+    workLine.reread();
 
-	// Put
-	WHSContainerTable::determineContainerClose(workLine.WorkId);
-	workLine = workExecute.putAwayToLocation(
-		workLine.WorkId,
-		3,
-		putLocation,
-		0,
-		userWH,
-		'',
-		licensePlate,
-		false
-	);
+    // Put
+    WHSContainerTable::determineContainerClose(workLine.WorkId);
+    workLine = workExecute.putAwayToLocation(
+        workLine.WorkId,
+        3,
+        putLocation,
+        0,
+        userWH,
+        '',
+        licensePlate,
+        false
+    );
 
-	// Create the license plate label
-	WHSLicensePlateLabelBuild labelBuild = new WHSLicensePlateLabelBuild(workLine.WorkId, WHSWorkLine::find((workLine.WorkId), 2), '', userWH);
-	labelBuild.buildLicensePlateLabels();
-	workLine = workExecute.confirmCustomWork(workLine.WorkId, 2, userWH);
+    // Create the license plate label
+    WHSLicensePlateLabelBuild labelBuild = new WHSLicensePlateLabelBuild(workLine.WorkId, WHSWorkLine::find((workLine.WorkId), 2), '', userWH);
+    labelBuild.buildLicensePlateLabels();
+    workLine = workExecute.confirmCustomWork(workLine.WorkId, 2, userWH);
 }
 catch
 {
-	// Get errors here
+    // Get errors here
 }
 finally
 {
-	// Do any post processing here
+    // Do any post processing here
 }
 ```
