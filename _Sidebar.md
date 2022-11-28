@@ -6,7 +6,7 @@
 * [Adding a Filter to a Field on a Form](https://github.com/arp6333/xplusplus/wiki/Adding-a-Filter-to-a-Field-on-a-Form)
 * [Creating Header Entity from Line Entity](https://github.com/arp6333/xplusplus/wiki/Creating-Header-Entity-from-Line-Entity)
 * [Mark Transactions / Invoices](https://github.com/arp6333/xplusplus/wiki/Mark-Transactions-Invoices)
-* [Import File into Entity Project through Code (WIP)](https://github.com/arp6333/xplusplus/wiki/Import-File-into-Entity-Project-through-Code)
+* [Import File into Entity Project through Code](https://github.com/arp6333/xplusplus/wiki/Import-File-into-Entity-Project-through-Code)
 * [Custom Dialog Class, Batch Job Class, & Remembering Parameters](https://github.com/arp6333/xplusplus/wiki/Custom-Dialog-Class,-Batch-Job-Class,-&-Remembering-Parameters)
 * [Work Pick and Put in x++ Code without using Warehouse App](https://github.com/arp6333/xplusplus/wiki/Work-Pick-and-Put-in-Code-without-using-Warehouse-App)
 
