@@ -1,4 +1,3 @@
-# Custom Lookup Function
 ## Creating a custom lookup on a grid column within a form
 
 ![image](https://user-images.githubusercontent.com/37150799/194642845-d4423644-e295-433a-a894-d6d8b27d584e.png)
