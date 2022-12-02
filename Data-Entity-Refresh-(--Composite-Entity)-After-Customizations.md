@@ -1,5 +1,3 @@
-# Refreshing Data Entities / Staging Tables After Customizations, Including Composite Entities
-
 ## Updating Entities 
 
 1. Both the entity extension and an extension of the staging table must be added to the project
