@@ -1,5 +1,4 @@
-# Creating Header Entity from Line Entity
-Avoid use of composite entities (ex. want to import data into composite entity without using XML)
+Allows avoiding use of composite entities (ex. want to import data into composite entity without using XML)
 
 1. Create extension and code extension of the Line entity, and extension of the Line Staging table
 
