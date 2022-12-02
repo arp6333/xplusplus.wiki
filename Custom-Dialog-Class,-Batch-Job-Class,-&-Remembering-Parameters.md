@@ -1,5 +1,3 @@
-# Custom Dialog Class, Batch Job Class, & Remembering Parameters
-
 [Relevant link](https://dynamics365musings.com/d365-batch-job/)
 
 Regular dialog classes should extend RunBase.
