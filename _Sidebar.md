@@ -20,6 +20,11 @@
 
 
 
+## **Other Snippets**
+* [Taking over a Workspace via TF Commands](https://github.com/arp6333/xplusplus/wiki/Taking-over-a-Workspace-via-TF-Commands)
+
+
+
 ## **Resources**
 
 <details>
