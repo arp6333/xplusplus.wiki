@@ -8,7 +8,7 @@
 
 3. Perform a DB sync and build once both entity and staging table are updated
 
-4. You can select in SQL to verify if the fields have been added to the staging table successfully (not to verify data, just that the fields were added correctly)
+4. You can select in SQL to verify if the fields have been added to the staging table successfully (not to verify data yet, just that the fields were added correctly)
 
 <img width="375" alt="image" src="https://user-images.githubusercontent.com/37150799/199101320-c17f2b31-382d-467f-8029-2e992365fa62.png">
 
