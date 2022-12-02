@@ -1,5 +1,3 @@
-# Mark Transactions / Invoices
-
 [Microsoft Link](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/financial/settletransact-obsolete#new-code-example)
 
 ```C#
