@@ -1,5 +1,3 @@
-## Import File into Entity
-
 [Original Code](https://community.dynamics.com/365/financeandoperations/b/startspacers/posts/d365fo-import-data-through-dmf-data-project-using-x)
 
 1. Create class to import the file into the entity
