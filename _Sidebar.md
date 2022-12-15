@@ -9,6 +9,7 @@
 * [Import File into Entity Project through Code](https://github.com/arp6333/xplusplus/wiki/Import-File-into-Entity-Project-through-Code)
 * [Custom Dialog Class, Batch Job Class, & Remembering Parameters](https://github.com/arp6333/xplusplus/wiki/Custom-Dialog-Class,-Batch-Job-Class,-&-Remembering-Parameters)
 * [Work Pick and Put in x++ Code without using Warehouse App](https://github.com/arp6333/xplusplus/wiki/Work-Pick-and-Put-in-Code-without-using-Warehouse-App)
+* [SFTP Connection and File Manipulation in D365FO](https://github.com/arp6333/xplusplus/wiki/SFTP-Connection-and-File-Manipulation-in-D365FO)
 
 
 
