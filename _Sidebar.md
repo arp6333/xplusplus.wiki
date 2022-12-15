@@ -99,6 +99,7 @@
 <summary><strong>Other</strong></summary>
 
 * [Dynamics 365 for Finance and Operations Development cookbook](https://www.amazon.com/Dynamics-Finance-Operations-Development-Cookbook/dp/1786468867/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=1631642341&sr=8-3)
+* [Accessing Azure Key Vault via REST](https://www.c-sharpcorner.com/article/how-to-access-azure-key-vault-secrets-through-rest-api-using-postman/)
 
 </details>
 
