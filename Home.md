@@ -1,4 +1,4 @@
-# Links
+D365 F&O x++ code snippets, guides, notes, and other helpful links
 
 ## **Code Snippets**
 
