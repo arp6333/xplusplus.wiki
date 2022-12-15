@@ -160,7 +160,7 @@ public str extractKey(str json, str keyName)
     int strTo   = strScan(json, "\",", strFrom, strLen(json));
     if (strTo == 0)
     {
-        // Remove closing json ("}) from the access token if it is the last record
+        // Remove closing json ("}) from the value if it is the last record
         strTo = strScan(json, "\"}", strFrom, strLen(json));
     }
 
@@ -411,7 +411,7 @@ class Rest
         int strTo   = strScan(json, "\",", strFrom, strLen(json));
         if (strTo == 0)
         {
-            // Remove closing json ("}) from the access token if it is the last record
+            // Remove closing json ("}) from the value if it is the last record
             strTo = strScan(json, "\"}", strFrom, strLen(json));
         }
 
