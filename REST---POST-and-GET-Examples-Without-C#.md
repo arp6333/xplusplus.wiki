@@ -11,7 +11,7 @@ using Microsoft.WindowsAzure.Storage.Blob.CloudBlockBlob;
 using Microsoft.WindowsAzure.Storage.File;
 ```
 
-The example is a Get example. Retrieving a key's value from an API is a common use case for a Get request. A Bearer Token is commonly needed to make Get requests so I have included it as a method parameter (but the parameters can be adjusted to any use case you have).
+First, I will show a Get example. Retrieving a key's value from an API is a common use case for a Get request. A Bearer Token is commonly needed to make Get requests so I have included it as a method parameter (but the parameters can be adjusted to any use case you have).
 
 ```C#
 /// <summary>
