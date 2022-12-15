@@ -35,6 +35,7 @@
 * [Data Entity method call sequence](https://axatoz.wordpress.com/2019/03/10/d365-data-entity-sequence/)
 * [Import data through DMF data project through x++ code](https://community.dynamics.com/365/financeandoperations/b/startspacers/posts/d365fo-import-data-through-dmf-data-project-using-x)
 * [DMF import - cash discounts not calculated](https://gfeaxblog.wordpress.com/2018/04/22/ax-2012-solved-issue-dmf-opening-balance-import-cash-discounts-are-not-calculated/)
+* [Password / Encrypted Field](https://daxonline.org/1745-how-to-store-encrypted-passwords-in-d365fo.html)
 
 </details>
 
