@@ -11,7 +11,7 @@ using Microsoft.WindowsAzure.Storage.Blob.CloudBlockBlob;
 using Microsoft.WindowsAzure.Storage.File;
 ```
 
-First, I will show a Get example. Retrieving a key's value from an API is a common use case for a Get request. A Bearer Token is commonly needed to make Get requests so I have included it as a method parameter (but the parameters can be adjusted to any use case you have).
+First, a GET example. Retrieving a key's value from an API is a common use case for a Get request. A Bearer Token is commonly needed to make Get requests so I have included it as a method parameter (but the parameters can be adjusted to any use case you have).
 
 ```C#
 /// <summary>
@@ -20,7 +20,7 @@ First, I will show a Get example. Retrieving a key's value from an API is a comm
 class Rest
 {
     /// <summary>
-    /// REST Get example.
+    /// REST GET example.
     /// </summary>
     /// <param name = "uri">URI to make the REST request to.</param>
     /// <param name = "keyName">Name of the key to retrieve.</param>
@@ -56,10 +56,10 @@ class Rest
             using (System.IO.Stream       responseStream = response.GetResponseStream())
             using (System.IO.StreamReader streamRead     = new System.IO.StreamReader(responseStream))
             {
-                // Read the entire response which comes in as json
+                // Read the entire response which comes in as JSON
                 str json = streamRead.ReadToEnd();
 
-                // Extract the value we want from json
+                // Extract the value we want from JSON
                 value = this.extractKey(json, keyName);
             }
         }
@@ -155,12 +155,12 @@ public str extractKey(str json, str keyName)
 {
     // Format the key
     str keyNameFormatted = "\"" + keyName "\":\"";
-    // Extract the value we want from json
+    // Extract the value we want from JSON
     int strFrom = strScan(json, keyNameFormatted , 0, strLen(json)) + strLen(keyNameFormatted);
     int strTo   = strScan(json, "\",", strFrom, strLen(json));
     if (strTo == 0)
     {
-        // Remove closing json ("}) from the value if it is the last record
+        // Remove closing JSON ("}) from the value if it is the last record
         strTo = strScan(json, "\"}", strFrom, strLen(json));
     }
 
@@ -170,11 +170,11 @@ public str extractKey(str json, str keyName)
 }
 ```
 
-Continuing from where we left off is a Post example. Retrieving a bearer token from an API is a common use case for a Post request for example. A Client ID and Client Secret are commonly needed to make Post requests so I have included them as method parameters (but the parameters can be adjusted to any use case you have).
+Continuing from where we left off is a POST example. Retrieving a bearer token from an API is a common use case for a POST request for example. A Client ID and Client Secret are commonly needed to make POST requests so I have included them as method parameters (but the parameters can be adjusted to any use case you have).
 
 ```C#
     /// <summary>
-    /// REST Post example.
+    /// REST POST example.
     /// </summary>
     /// <param name = "uri">URI to make the REST request to.</param>
     /// <param name = "keyName">Name of the key to retrieve.</param>
@@ -233,10 +233,10 @@ Use your API docs for what parameters need to be passed in. In this example, the
                 using (System.IO.Stream       responseStream = response.GetResponseStream())
                 using (System.IO.StreamReader streamRead     = new System.IO.StreamReader(responseStream))
                 {
-                    // Read the entire response which comes in as json
+                    // Read the entire response which comes in as JSON
                     str json = streamRead.ReadToEnd();
 
-                    // Extract the value we want from json
+                    // Extract the value we want from JSON
                     // This utilizes the same method as we did above in the Get example!
                     value = this.extractKey(json, keyName);
 
@@ -257,7 +257,7 @@ Use your API docs for what parameters need to be passed in. In this example, the
 }
 ```
 
-You can see how we can use both Get and Post calls individually, but also in conjunction with one another. Use the postExample method to retrieve a bearer token, then use the getExample method to retrieve a key's value using that bearer token. Of course this all depends on the REST request you are trying to make.
+You can see how we can use both GET and POST calls individually, but also in conjunction with one another. Use the postExample method to retrieve a bearer token, then use the getExample method to retrieve a key's value using that bearer token. Of course this all depends on the REST request you are trying to make.
 
 Full code:
 
@@ -275,7 +275,7 @@ using Microsoft.WindowsAzure.Storage.File;
 class Rest
 {
     /// <summary>
-    /// REST Get example.
+    /// REST GET example.
     /// </summary>
     /// <param name = "uri">URI to make the REST request to.</param>
     /// <param name = "keyName">Name of the key to retrieve.</param>
@@ -311,9 +311,9 @@ class Rest
             using (System.IO.Stream       responseStream = response.GetResponseStream())
             using (System.IO.StreamReader streamRead     = new System.IO.StreamReader(responseStream))
             {
-                // Read the entire response which comes in as json
+                // Read the entire response which comes in as JSDN
                 str json = streamRead.ReadToEnd();
-                // Extract the value we want from json
+                // Extract the value we want from JSON
                 value = this.extractKey(json, keyName);
             }
         }
@@ -327,7 +327,7 @@ class Rest
     }
 
     /// <summary>
-    /// REST Post example.
+    /// REST POST example.
     /// </summary>
     /// <param name = "uri">URI to make the REST request to.</param>
     /// <param name = "keyName">Name of the key to retrieve.</param>
@@ -349,7 +349,7 @@ class Rest
             utf8    = System.Text.Encoding::get_UTF8();
             request = System.Net.WebRequest::Create(uri);
 
-            // Pass in headers here - but you may not have any for a Post request
+            // Pass in headers here - but you may not have any for a POST request
             // See the getExample method for an example, but they can be added like this:
             //System.Net.WebHeaderCollection httpHeader = new System.Net.WebHeaderCollection();
             //httpHeader.Add("Key", "Value");
@@ -375,10 +375,10 @@ class Rest
                 using (System.IO.Stream       responseStream = response.GetResponseStream())
                 using (System.IO.StreamReader streamRead     = new System.IO.StreamReader(responseStream))
                 {
-                    // Read the entire response which comes in as json
+                    // Read the entire response which comes in as JSON
                     str json = streamRead.ReadToEnd();
 
-                    // Extract the value we want from json
+                    // Extract the value we want from JSON
                     // This utilizes the same method as we did above in the Get example!
                     value = this.extractKey(json, keyName);
 
@@ -411,7 +411,7 @@ class Rest
         int strTo   = strScan(json, "\",", strFrom, strLen(json));
         if (strTo == 0)
         {
-            // Remove closing json ("}) from the value if it is the last record
+            // Remove closing JSON ("}) from the value if it is the last record
             strTo = strScan(json, "\"}", strFrom, strLen(json));
         }
 
