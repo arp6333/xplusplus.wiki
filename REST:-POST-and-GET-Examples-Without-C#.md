@@ -170,7 +170,7 @@ public str extractKey(str json, str keyName)
 }
 ```
 
-Continuing from where we left off is a POST example. Retrieving a bearer token from an API is a common use case for a POST request for example. A Client ID and Client Secret are commonly needed to make POST requests so I have included them as method parameters (but the parameters can be adjusted to any use case you have).
+Continuing from where we left off is a POST example. Retrieving a bearer token from an API is a common use case for a POST request for. A Client ID and Client Secret are commonly needed to make POST requests so I have included them as method parameters (but the parameters can be adjusted to any use case you have).
 
 ```C#
     /// <summary>
@@ -196,7 +196,7 @@ Continuing from where we left off is a POST example. Retrieving a bearer token f
             utf8    = System.Text.Encoding::get_UTF8();
             request = System.Net.WebRequest::Create(uri);
 
-            // Pass in headers here - but you may not have any for a Post request
+            // Pass in headers here - but you may not have any for a POST request
             // See the getExample method for an example, but they can be added like this:
             //System.Net.WebHeaderCollection httpHeader = new System.Net.WebHeaderCollection();
             //httpHeader.Add("Key", "Value");
