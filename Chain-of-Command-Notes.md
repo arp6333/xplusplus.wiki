@@ -77,6 +77,10 @@ final class SalesEditLinesSalesParmLine_Extension
         // formRun.design().controlName(formControlStr(-FormName-, -ControlName-))
         // We can use the 'as' keyword to assign it to any type of FormControl, this example just uses the FormDateControl
 	FormDateControl dateControl      = formRun.design().controlName(formControlStr(SalesEditLines, DateControl)) as FormDateControl;
+
+        // To access a form variable, you can use 'element'
+        // For example, if the main form has a variable declared 'str stringVariable' it can be retrieved in the extension using:
+        str stringVariable = element.stringVariable;
     }
 
 }
