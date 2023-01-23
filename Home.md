@@ -47,6 +47,7 @@ D365 F&O x++ code snippets, guides, notes, and other helpful links
 * [Fit SSRS Report on one page](https://stackoverflow.com/questions/31857206/reporting-services-how-to-fit-pdf-export-on-one-page)
 * ["Something went wrong while generating the report. Please try again"](https://community.dynamics.com/365/financeandoperations/b/365finopsknowledge/posts/something-went-wrong-while-generating-the-report-please-try-again-in-d365f-o-ssrs-reports)
 * [Set default SSRS parameter values](https://community.dynamics.com/365/financeandoperations/b/daxology/posts/initializing-dialog-field-values-on-ssrs-report-in-d365fo)
+* [Modifying a Microsoft standard report](https://nuxulu.com/2019-10-10-extend-the-standard-reports-in-dynamics-365-finance-and-operations/)
 
 </details>
 
