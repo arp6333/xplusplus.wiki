@@ -123,6 +123,8 @@ You can also click 'Target fields' to verify any new fields have successfully be
 
 <img width="195" alt="image" src="https://user-images.githubusercontent.com/37150799/199102697-6427254f-dc97-4ddf-a82c-459329ae6035.png">
 
+You can use '/data' or '/data/<EntityName>' in the URL to view the data in the entity quickly from the front-end.
+
 
  
 
