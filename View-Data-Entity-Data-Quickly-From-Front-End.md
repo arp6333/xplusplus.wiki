@@ -1,4 +1,4 @@
-You can use '/data' or '/data/<EntityName>' in the URL to view the data in the entity quickly from the front-end. The entity name **IS** case sensitive!
+You can use '/data' or '/data/<EntityName>' in the URL to view the data in the entity quickly from the front-end. The entity name **IS** case sensitive! It may take a few moments to load for the first time.
 
 After the Data Entity name in the URL, you can use a '?' to add parameters for data filtering.
 
