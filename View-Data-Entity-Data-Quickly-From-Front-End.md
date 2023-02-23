@@ -5,7 +5,7 @@ After the Data Entity name in the url address place a ? then you can start addin
 Example: (don't worry about spacing and non-URL characters as they will be fixed once you hit enter)
 
 ```
-/data/SalesInvoiceLines?cross-company=true&$filter=InvoiceId eq 'INV000000001'
+-url-.dynamics.com/data/SalesInvoiceLines?cross-company=true&$filter=InvoiceId eq 'INV000000001'
 ```
 
 Some query options:
