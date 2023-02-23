@@ -18,7 +18,7 @@
 
 * [Chain of Command Notes](https://github.com/arp6333/xplusplus/wiki/Chain-of-Command-Notes)
 * [Data Entity & Data Keys Notes](https://github.com/arp6333/xplusplus/wiki/Data-Entities-&-Data-Keys-Notes)
-* [Data Entity Refresh (+ Composite Entity) After Customizations](https://github.com/arp6333/xplusplus/wiki/Data-Entity-Refresh-(--Composite-Entity)-After-Customizations)
+* [Data Entity Refresh (+ Composite Entity) After Customizations](https://github.com/arp6333/xplusplus/wiki/Data-Entity-Refresh-(Including--Composite-Entity)-After-Customizations)
 
 
 
