@@ -1,6 +1,6 @@
 You can use '/data' or '/data/<EntityName>' in the URL to view the data in the entity quickly from the front-end. The entity name **IS** case sensitive!
 
-After the Data Entity name in the url address place a ? then you can start adding the parameters the & will let you add multiple parameters.
+After the Data Entity name in the URL, you can use a '?' to add parameters for data filtering.
 
 Example: (don't worry about spacing and non-URL characters as they will be fixed once you hit enter)
 
@@ -16,17 +16,17 @@ Some query options:
 * $top
 * $select
 
-Filter options:
+Filter specific options:
 
 $filter:
-* Equals (eq)
-* Not equals (ne)
-* Greater than (gt)
-* Greater than or equal (ge)
-* Less than (lt)
-* Less than or equal (le)
-* And
-* Or
-* Not
+* eq (Equals)
+* ne (Not equals)
+* gt (Greater than)
+* ge (Greater than or equal)
+* lt (Less than)
+* le (Less than or equal)
+* and
+* or
+* not
 
 https://docs.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/data-entities/odata
