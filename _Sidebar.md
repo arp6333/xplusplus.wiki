@@ -58,10 +58,17 @@
 * [Method wrapping and Chain of Command](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/extensibility/method-wrapping-coc)
 * [Chain of Command forms, datasources](https://dynamics365musings.com/chain-of-command-for-form-datasource/)
 * [Refresh, reread, research, executeQuery](https://d365ffo.com/2021/04/02/d365ffo-ax-x-tutorial-refresh-reread-research-executequery-which-one-to-use/)
-* [Warehouse Management App (WHS) tips](https://cloudblogs.microsoft.com/dynamics365/no-audience/2015/03/13/creating-custom-solutions-with-the-warehouse-mobile-device-portal/)
 * [Creating a custom batch job dialog class](https://dynamics365musings.com/d365-batch-job/)
 * [REST in x++](https://allaboutdynamic.com/2020/09/07/d365-fo-consume-call-restful-api-using-x-pass-request-header-post-json-message-in-body/)
 * [Another REST in x++](https://msdax.wordpress.com/2018/04/30/ax-2012-call-restful-api-using-basic-authentication-x-dynamics-ax-2012/)
+
+</details>
+
+<details>
+<summary><strong>Warehouse App</strong></summary>
+
+* [Warehouse Management App tips](https://cloudblogs.microsoft.com/dynamics365/no-audience/2015/03/13/creating-custom-solutions-with-the-warehouse-mobile-device-portal/)
+* [More Warehouse Management App tips](https://cloudblogs.microsoft.com/dynamics365/it/2017/07/06/customizing-the-warehousing-mobile-app/?source=dynamicsaxscm)
 
 </details>
 
