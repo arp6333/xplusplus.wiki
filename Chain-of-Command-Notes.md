@@ -71,7 +71,7 @@ final class SalesEditLinesSalesParmLine_Extension
 
 	// Get another datasource from the same parent form	
         // formRun.dataSource(formDataSourceStr(-FormName-, -DataSourceName-))
- 	DataSource      SalesParmTableDS = formRun.dataSource(formDataSourceStr(SalesEditLines, SalesParmTable));
+ 	FormDataSource      SalesParmTableDS = formRun.dataSource(formDataSourceStr(SalesEditLines, SalesParmTable));
 
 	// Get a control from the parent form
         // formRun.design().controlName(formControlStr(-FormName-, -ControlName-))
