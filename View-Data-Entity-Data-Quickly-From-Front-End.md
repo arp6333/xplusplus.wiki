@@ -2,6 +2,8 @@ You can use '/data' or '/data/<EntityName>' in the URL to view the data in the e
 
 After the Data Entity name in the URL, you can use a '?' to add parameters for data filtering.
 
+The Dyanmics user you are logged in as must have a company assigned to them or else it will default to 'DAT' data (which most likely will show as empty); or you can use the flag 'cross-company=true'.
+
 Example: (don't worry about spacing and non-URL characters as they will be fixed once you hit enter)
 
 ```
