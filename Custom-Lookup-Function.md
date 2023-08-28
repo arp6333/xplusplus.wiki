@@ -69,14 +69,14 @@ public void lookup(FormControl _formControl, str _filterStr)
 
     // Here we will insert AccountNum and Name into our temp table, first retrieving the Vendor Names/Nums and then the Customer Names/Nums
 
-    // Get all AccounNums and Names from VendTable
+    // Get all AccountNums and Names from VendTable
     insert_recordset tmp (AccountNum, Name)
         select AccountNum from vendTable
         group by AccountNum
         join Name from dirPartyTable
         group by Name
             where dirPartyTable.recId == vendTable.Party;
-    // Get all AccounNums and Names from CustTable
+    // Get all AccountNums and Names from CustTable
     insert_recordset tmp (AccountNum, Name)
         select AccountNum from custTable
         group by AccountNum
