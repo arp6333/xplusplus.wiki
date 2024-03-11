@@ -186,6 +186,7 @@ public void run()
     // Create the connection info object
     var connectionInfo = new ConnectionInfo(
         connectionParameters.SFTPConnection,
+        connectionParameters.SFTPPort,
         connectionParameters.SFTPUserId,
         new PasswordAuthenticationMethod(
             connectionParameters.SFTPUserId, 
