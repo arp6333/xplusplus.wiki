@@ -1,20 +1,20 @@
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <AxDataEntityView xmlns:i="http://www.w3.org/2001/XMLSchema-instance">
-	<Name>c2c_LedgerTransVoucherEntity</Name>
+	<Name>LedgerTransVoucherEntity</Name>
 	<SourceCode>
 		<Declaration><![CDATA[
-public class c2c_LedgerTransVoucherEntity extends common
+public class LedgerTransVoucherEntity extends common
 {
 }
 ]]></Declaration>
 		<Methods />
 	</SourceCode>
-	<Label>@c2c_Label:ledgerTransVoucherEntity</Label>
+	<Label>@Label:ledgerTransVoucherEntity</Label>
 	<Tags>Journal</Tags>
 	<AllowRowVersionChangeTracking>Yes</AllowRowVersionChangeTracking>
 	<DataManagementEnabled>Yes</DataManagementEnabled>
-	<DataManagementStagingTable>c2c_LedgerTransVoucherStaging</DataManagementStagingTable>
+	<DataManagementStagingTable>LedgerTransVoucherStaging</DataManagementStagingTable>
 	<EntityCategory>Transaction</EntityCategory>
 	<IsPublic>Yes</IsPublic>
 	<IsReadOnly>Yes</IsReadOnly>
