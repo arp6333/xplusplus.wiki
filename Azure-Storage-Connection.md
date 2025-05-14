@@ -1,8 +1,9 @@
 ## Connecting to Azure storage without using WindowsAzure.Storage / Connection String [(deprecated in 10.0.44)](https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/fin-ops/get-started/removed-deprecated-features-platform-updates#migration-from-deprecated-libraries--windowsazurestorage-and-microsoftazurestorage-to-azurestorageblobs)
 
-Follow the initial steps by Microsoft to register an Azure app and assign it the correct roles for the Azure storage location: [link](https://learn.microsoft.com/en-us/dotnet/azure/sdk/authentication/on-premises-apps?tabs=azure-portal%2Cwindows%2Ccommand-line)
+Follow the initial steps by Microsoft to register an Azure app and assign it the correct roles for the Azure storage location.
+The only steps needed are **"Register the app in Azure"** and **"Assign roles to the application service principal"**. Be sure to keep note of the Application (Client) Id, Directory (Tenant) Id, and Client Secret from the **"Register the app in Azure"** step (the client secret especially as it will be censored after generation).
 
-The only steps needed are **"Register the app in Azure"** and **"Assign roles to the application service principal"**. Be sure to keep note of the Application (Client) Id, Directory (Tenant) Id, and Client Secret from the **"Register the app in Azure"** step.
+[Link here](https://learn.microsoft.com/en-us/dotnet/azure/sdk/authentication/on-premises-apps?tabs=azure-portal%2Cwindows%2Ccommand-line)
 
 ***
 
