@@ -13,6 +13,8 @@ D365 F&O x++ code snippets, guides, notes, and other helpful links
 * [Work Pick and Put in x++ Code without using Warehouse App](https://github.com/arp6333/xplusplus/wiki/Work-Pick-and-Put-in-Code-without-using-Warehouse-App)
 * [SFTP Connection and File Manipulation](https://github.com/arp6333/xplusplus/wiki/SFTP-Connection-and-File-Manipulation-in-D365FO)
 * [REST: POST and GET Examples Without C#](https://github.com/arp6333/xplusplus/wiki/REST:-POST-and-GET-Examples-Without-C%23)
+* [General Ledger Entity](https://github.com/arp6333/xplusplus/wiki/General-Ledger-Entity)
+* [Azure Storage Connection](https://github.com/arp6333/xplusplus/wiki/Azure-Storage-Connection)
 
 
 
