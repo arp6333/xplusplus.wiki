@@ -69,14 +69,14 @@ public static class AzureStorageHelper
         IEnumerable         blobEnumerable;
         IEnumerator         blobEnumerator;
         BlobContainerClient blobContainerClient;
+        BlobClient          blobClient;
         BlobItem            blobFile;
         List                fileList = new List(Types::AnyType);
 
         // Connect to Azure storage
-        blobContainerClient = AzureStorageHelper::connectToStorage(connParam);
+        blobContainerClient = c2c_AzureStorageHelper::connectToStorage(connParam);
 
         // Add each blob file to the list of files to return
-        // Passing in the AzureFolder as the 3rd param here is optional: if there are no additional folders, the param can instead be an empty string ''
         blobEnumerable      = blobContainerClient.GetBlobs(
             BlobTraits::None, BlobStates::None, connParam.AzureFolder + @'/', CancellationToken::None);
         blobEnumerator      = blobEnumerable.GetEnumerator();
@@ -85,8 +85,9 @@ public static class AzureStorageHelper
             var blobItem = blobEnumerator.Current;
             if (blobItem is BlobItem)
             {
-                blobFile = blobItem;
-                fileList.addEnd(blobFile);
+                blobFile    = blobItem;
+                blobClient  = blobContainerClient.GetBlobClient(blobFile.Name);
+                fileList.addEnd(blobClient);
             }
         }
 
@@ -119,24 +120,21 @@ public static class AzureStorageHelper
 To read in the actual file from the list of files given in the retrieveFilesFromBlob() method, you can use this code (or you can put this code directly in the method to read the files right away if that works better for your needs):
 
 ```C#
-str             fileName, fileContents;
-CloudBlockBlob  cloudBlockBlob;
-List            fileList        = AzureStorageHelper::retrieveFilesFromBlob(connParam);
-ListIterator    fileIterator    = new ListIterator(fileList);
+str                 fileName, blobContents;
+BlobClient          cloudBlockBlob;
+BlobDownloadResult  downloadResult;
+List                fileList        = AzureStorageHelper::retrieveFilesFromBlob(connParam);
+ListIterator        fileIterator    = new ListIterator(fileList);
 while (fileIterator.more())
 {
     try
     {
-        cloudBlockBlob  = fileIterator.value();
-        fileName        = cloudBlockBlob.Name;
+        blobClient      = fileIterator.value();
+        fileName        = blobClient.Name;
     
         // Read in the file
-        cloudBlockBlob.FetchAttributes(null, null, null);
-        using (Stream       stream          = cloudBlockBlob.OpenRead(null, null, null))
-        using (StreamReader streamReader    = new System.IO.StreamReader(stream))
-        {
-            fileContents = streamReader.ReadToEnd();
-        }
+        downloadResult  = blobClient.DownloadContent();
+        blobContents    = downloadResult.Content.ToString();
     }
 }
 ```
