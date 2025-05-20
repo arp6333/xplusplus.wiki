@@ -74,7 +74,7 @@ public static class AzureStorageHelper
         List                fileList = new List(Types::AnyType);
 
         // Connect to Azure storage
-        blobContainerClient = c2c_AzureStorageHelper::connectToStorage(connParam);
+        blobContainerClient = AzureStorageHelper::connectToStorage(connParam);
 
         // Add each blob file to the list of files to return
         blobEnumerable      = blobContainerClient.GetBlobs(
