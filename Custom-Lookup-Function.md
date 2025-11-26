@@ -65,6 +65,7 @@ public void lookup(FormControl _formControl, str _filterStr)
     CustTable     custTable;
     DirPartyTable dirPartyTable;
 
+    delete_from tmp;
     tmp.clear();    
 
     // Here we will insert AccountNum and Name into our temp table, first retrieving the Vendor Names/Nums and then the Customer Names/Nums
@@ -88,6 +89,7 @@ public void lookup(FormControl _formControl, str _filterStr)
     tmp.insert();
 
     qbds = query.addDataSource(tableNum(CustVendOutTmp)); // Put the same desired tmp lookup table in the query build datasource
+    qbds.addSortField(fieldNum(CustVendOutTmp, Name), SortOrder::Ascending);
 
     // Add the field(s) we want to display in the lookup from the tmp table
     sysTableLookup.addLookupfield(fieldNum(CustVendOutTmp, Name), true);
