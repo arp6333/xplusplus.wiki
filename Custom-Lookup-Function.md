@@ -29,9 +29,12 @@ public void lookup(FormControl _formControl, str _filterStr)
     qbds = query.addDataSource(tableNum(VendTable)); // Put the same desired lookup table in the query build datasource
 
     // Add the field(s) we want to display in the lookup
-    sysTableLookup.addLookupfield(fieldNum(VendTable, AccountNum), true);
+    sysTableLookup.addLookupfield(fieldNum(VendTable, AccountNum), true); // true indicates this is the field we want to return when the user selects it
     // We can also use table methods in lookup
     // sysTableLookup.addLookupMethod(tableMethodStr(VendTable, customerAccountName));
+
+    // To allow a group by on the query if needed, we need to use this method
+    // sysTableLookup.parmUseLookupValue(false);
 
     sysTableLookup.parmQuery(query);
     sysTableLookup.performFormLookup();
@@ -92,7 +95,7 @@ public void lookup(FormControl _formControl, str _filterStr)
     qbds.addSortField(fieldNum(CustVendOutTmp, Name), SortOrder::Ascending);
 
     // Add the field(s) we want to display in the lookup from the tmp table
-    sysTableLookup.addLookupfield(fieldNum(CustVendOutTmp, Name), true);
+    sysTableLookup.addLookupfield(fieldNum(CustVendOutTmp, Name));
     sysTableLookup.addLookupfield(fieldNum(CustVendOutTmp, AccountNum), true);
 
     sysTableLookup.parmQuery(query);
